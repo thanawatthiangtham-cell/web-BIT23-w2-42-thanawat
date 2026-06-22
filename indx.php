@@ -84,13 +84,13 @@
         
         <form action="result.php" method="post">
             <label for="product_name">ด้าน1</label>
-            <input type="text" id="product_name" name="p_name" placeholder="จำนวณด้าน" required>
+            <input type="text" id="product_name" name="p_side1" placeholder="จำนวณด้าน" required>
 
             <label for="product_price">ด้าน2:</label>
-            <input type="number" id="product_price" name="p_price" placeholder="จำนวณด้าน" required>
+            <input type="number" id="product_price" name="p_side2" placeholder="จำนวณด้าน" required>
 
             <label for="product_qty">ด้าน3:</label>
-            <input type="number" id="product_qty" name="p_qty" placeholder="จำนวณด้าน" required>
+            <input type="number" id="product_qty" name="p_side3" placeholder="จำนวณด้าน" required>
 
             <input type="submit" value="คำนวณราคา">
         </form>

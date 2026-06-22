@@ -84,9 +84,9 @@
 
         <?php
             // 1. รับค่าที่ส่งมาจากฟอร์ม (หน้า index)
-            $p_name = $_POST['p_name'];
-            $p_price = $_POST['p_price'];
-            $p_qty = $_POST['p_qty'];
+            $p_name = $_POST['p_side1'];
+            $p_price = $_POST['p_side2'];
+            $p_qty = $_POST['p_side3'];
 
             // 2. แสดงรายละเอียดสินค้า
             echo "<p><span>ด้าน1:</span> <strong>$p_name</strong></p>";
